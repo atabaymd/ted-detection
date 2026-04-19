@@ -1,0 +1,86 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ---- PyInstaller / app build artefacts ----
+*.manifest
+*.spec.bak
+*.app/
+ted_detector.app/
+pyinstaller_build/
+
+# ---- Model weights & large binaries (if added later) ----
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.safetensors
+*.bin
+*.weights
+*.pb
+*.tflite
+
+# ---- Datasets & local data (only raw/bulky files) ----
+# Source code under data/ and models/ IS tracked; only heavy data dumps are ignored
+data/raw/
+data/external/
+data/interim/
+data/processed/
+data/*.zip
+data/*.tar
+data/*.tar.gz
+data/*.npz
+data/*.npy
+data/*.parquet
+
+# ---- Jupyter / IDE ----
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+*.bak
+*.swp
+logs/
+runs/
+wandb/
+mlruns/
+tmp/
+
+# ---- Secrets / config overrides ----
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+secrets.yaml

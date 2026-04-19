@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a5276;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0e3d5c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iris" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2980b9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a6fa0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5dade2;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#2e86c1;stop-opacity:0" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background rounded rectangle -->
+  <rect x="0" y="0" width="1024" height="1024" rx="220" ry="220" fill="url(#bg)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.05" stroke="#fff" stroke-width="1">
+    <line x1="0" y1="256" x2="1024" y2="256"/>
+    <line x1="0" y1="512" x2="1024" y2="512"/>
+    <line x1="0" y1="768" x2="1024" y2="768"/>
+    <line x1="256" y1="0" x2="256" y2="1024"/>
+    <line x1="512" y1="0" x2="512" y2="1024"/>
+    <line x1="768" y1="0" x2="768" y2="1024"/>
+  </g>
+  
+  <!-- Outer glow -->
+  <ellipse cx="512" cy="480" rx="320" ry="200" fill="url(#glow)" opacity="0.3"/>
+  
+  <!-- Eye shape - upper lid -->
+  <path d="M 160 480 Q 340 260 512 260 Q 684 260 864 480" 
+        fill="none" stroke="#ecf0f1" stroke-width="28" stroke-linecap="round"
+        filter="url(#shadow)"/>
+  
+  <!-- Eye shape - lower lid -->
+  <path d="M 160 480 Q 340 680 512 680 Q 684 680 864 480" 
+        fill="none" stroke="#ecf0f1" stroke-width="28" stroke-linecap="round"/>
+  
+  <!-- Eye fill (sclera) -->
+  <path d="M 160 480 Q 340 260 512 260 Q 684 260 864 480 Q 684 680 512 680 Q 340 680 160 480 Z"
+        fill="#f8f9fa" opacity="0.95"/>
+  
+  <!-- Iris outer -->
+  <circle cx="512" cy="470" r="145" fill="url(#iris)" opacity="0.95"/>
+  
+  <!-- Iris detail rings -->
+  <circle cx="512" cy="470" r="130" fill="none" stroke="#2471a3" stroke-width="2" opacity="0.5"/>
+  <circle cx="512" cy="470" r="110" fill="none" stroke="#2471a3" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="512" cy="470" r="90" fill="none" stroke="#1a5276" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Iris radial lines -->
+  <g stroke="#1a5276" stroke-width="1.5" opacity="0.2">
+    <line x1="512" y1="325" x2="512" y2="400"/>
+    <line x1="512" y1="540" x2="512" y2="615"/>
+    <line x1="367" y1="470" x2="442" y2="470"/>
+    <line x1="582" y1="470" x2="657" y2="470"/>
+    <line x1="410" y1="368" x2="460" y2="418"/>
+    <line x1="564" y1="522" x2="614" y2="572"/>
+    <line x1="410" y1="572" x2="460" y2="522"/>
+    <line x1="564" y1="418" x2="614" y2="368"/>
+  </g>
+  
+  <!-- Pupil -->
+  <circle cx="512" cy="470" r="60" fill="#0b1a2e"/>
+  
+  <!-- Pupil reflection -->
+  <circle cx="490" cy="445" r="18" fill="#fff" opacity="0.85"/>
+  <circle cx="530" cy="460" r="8" fill="#fff" opacity="0.5"/>
+  
+  <!-- AI scan lines (horizontal) -->
+  <g stroke="#e74c3c" stroke-width="2.5" opacity="0.7">
+    <line x1="180" y1="380" x2="300" y2="380"/>
+    <line x1="724" y1="380" x2="844" y2="380"/>
+    <line x1="180" y1="560" x2="300" y2="560"/>
+    <line x1="724" y1="560" x2="844" y2="560"/>
+  </g>
+  
+  <!-- AI scan corners (detection brackets) -->
+  <g stroke="#e74c3c" stroke-width="3.5" fill="none" opacity="0.8">
+    <!-- Top-left -->
+    <path d="M 200 340 L 200 310 L 240 310"/>
+    <!-- Top-right -->
+    <path d="M 824 340 L 824 310 L 784 310"/>
+    <!-- Bottom-left -->
+    <path d="M 200 620 L 200 650 L 240 650"/>
+    <!-- Bottom-right -->
+    <path d="M 824 620 L 824 650 L 784 650"/>
+  </g>
+  
+  <!-- Small measurement indicators -->
+  <g stroke="#2ecc71" stroke-width="2" opacity="0.6">
+    <!-- MRD1 indicator -->
+    <line x1="512" y1="290" x2="512" y2="340" stroke-dasharray="4,4"/>
+    <line x1="500" y1="290" x2="524" y2="290"/>
+    <line x1="500" y1="340" x2="524" y2="340"/>
+    
+    <!-- PF height indicator -->
+    <line x1="860" y1="310" x2="860" y2="640" stroke-dasharray="4,4"/>
+    <line x1="848" y1="310" x2="872" y2="310"/>
+    <line x1="848" y1="640" x2="872" y2="640"/>
+  </g>
+  
+  <!-- Bottom label bar -->
+  <rect x="200" y="760" width="624" height="80" rx="40" ry="40" 
+        fill="#e74c3c" opacity="0.9" filter="url(#shadow)"/>
+  
+  <!-- Label text -->
+  <text x="512" y="812" text-anchor="middle" fill="#fff" 
+        font-family="SF Pro Display, Helvetica Neue, Arial, sans-serif" 
+        font-size="38" font-weight="700" letter-spacing="3">
+    TED DETECTOR
+  </text>
+  
+  <!-- Small "AI" badge -->
+  <rect x="830" y="150" width="80" height="40" rx="20" ry="20" fill="#2ecc71" opacity="0.9"/>
+  <text x="870" y="178" text-anchor="middle" fill="#fff" 
+        font-family="SF Pro Display, Helvetica Neue, Arial, sans-serif" 
+        font-size="22" font-weight="700">AI</text>
+</svg>
